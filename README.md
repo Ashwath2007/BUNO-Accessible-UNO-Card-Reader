@@ -64,6 +64,20 @@ The prototype combines the Raspberry Pi, camera, button, vibration motor, and au
 
 The Raspberry Pi handles the whole process, from detecting the button press and taking the picture to announcing the card and controlling the vibration motor.
 
+### State Diagram
+
+<p align="center">
+  <img src="images/state-diagram.jpg" alt="BUNO system state diagram" width="500">
+</p>
+
+### 3D-Printed Enclosure
+
+<p align="center">
+  <img src="images/enclosure-design.png" alt="BUNO 3D-printed enclosure design" width="600">
+</p>
+
+We designed a custom enclosure to hold the hardware and help keep the UNO card in the correct position for the camera.
+
 ## Testing
 
 We tested BUNO with different UNO colors, numbers, action cards, and lighting conditions.
