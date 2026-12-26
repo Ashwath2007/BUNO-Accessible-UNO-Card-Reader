@@ -1,5 +1,9 @@
 # BUNO — Accessible UNO Card Reader
 
+<p align="center">
+  <img src="images/buno-prototype.jpg" alt="BUNO accessible UNO card reader prototype" width="600">
+</p>
+
 BUNO is an assistive UNO card reader that my team and I built to make UNO more accessible for blind and visually impaired players.
 
 The idea was simple: a player should be able to use a normal UNO deck without needing someone else to tell them what card they are holding. With BUNO, the user places a card in the reader and presses a button. A camera takes a picture of the card, the system identifies it, and the result is spoken through an earphone. The device also vibrates to let the user know that the scan was completed.
