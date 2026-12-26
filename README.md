@@ -35,6 +35,20 @@ We wanted to build something that would let blind and sighted players play toget
 - GPIO connections
 - Custom 3D-printed card holder and enclosure
 
+### Prototype & Hardware
+
+<p align="center">
+  <img src="images/buno-internals.jpg" alt="BUNO internal electronics and Raspberry Pi hardware" width="500">
+</p>
+
+The prototype combines the Raspberry Pi, camera, button, vibration motor, and audio output inside a custom enclosure.
+
+### Circuit Design
+
+<p align="center">
+  <img src="images/circuit-design.png" alt="BUNO circuit design" width="600">
+</p>
+
 ## Software
 
 - Python
