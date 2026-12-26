@@ -127,6 +127,24 @@ BUNO was developed as an **FSE 100 engineering project at Arizona State Universi
 - Tran Cong Minh Nguyen
 - Aaron Varghese James
 
+## Running the Project
+
+Install the Python dependencies:
+
+    pip install -r requirements.txt
+
+BUNO also uses `fswebcam` for the camera and `espeak` for audio output.
+
+Set your OpenAI API key as an environment variable:
+
+    export OPENAI_API_KEY="your-api-key"
+
+Then run:
+
+    python3 buno.py
+
+The program will wait for the physical button to be pressed before scanning a card.
+
 ## Security
 
 API keys are not included in this repository. The OpenAI API key should be stored as an environment variable:
